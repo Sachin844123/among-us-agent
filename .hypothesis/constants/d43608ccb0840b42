@@ -1,0 +1,4 @@
+# file: C:\Users\Sachin Singh\AppData\Roaming\Python\Python312\site-packages\trio\_core\_run.py
+# hypothesis_version: 6.151.9
+
+[0.0, 0.5, 1000, 10000, 200000, ', cancelled', '<init>', 'Callable[..., Any]', 'FATAL INTERNAL ERROR', 'FnT', 'Outcome[Any]', 'PosArgT', 'RetT', 'StatusT', 'StatusT_co', 'StatusT_contra', 'TASK_STATUS_IGNORED', '__notes__', 'active', 'after_io_wait', 'after_run', 'after_task_step', 'ag_frame', 'ago', 'before_io_wait', 'before_run', 'before_task_step', 'cr_frame', 'epoll', 'exited', 'from now', 'gi_frame', 'kqueue', 'linux', 'runner', 'task_exited', 'task_scheduled', 'task_spawned', 'trio', 'unbound', 'unsupported platform', 'win32']

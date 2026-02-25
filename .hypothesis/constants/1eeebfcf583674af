@@ -1,0 +1,4 @@
+# file: C:\Projects\Amongus\among_us_agent.py
+# hypothesis_version: 6.151.9
+
+[0.0, 0.5, 15.0, 100.0, 100, 'I vote for {target}.', 'I was at {location}.', 'I was in {location}.', 'Observing for now.', 'Skipping.', 'Voting {target}.', '__main__', 'accusation', 'crewmate', 'impostor', 'location', 'self_report', 'skip', 'statement', 'task', 'vote']
